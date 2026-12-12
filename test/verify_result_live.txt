@@ -1,0 +1,123 @@
+PASS every file under site/ is below 4 MB
+PASS desktop · overview renders (Overview)
+PASS no horizontal page overflow · desktop · overview (1440 vs 1440)
+PASS axe 0 violations · desktop · overview
+PASS desktop · overview every panel and KPI has a tooltip (42 tooltips)
+PASS desktop · lab renders (Fault lab)
+PASS no horizontal page overflow · desktop · lab (1440 vs 1440)
+PASS axe 0 violations · desktop · lab
+PASS desktop · lab every panel and KPI has a tooltip (4 tooltips)
+PASS desktop · dag renders (DAG & runs)
+PASS no horizontal page overflow · desktop · dag (1440 vs 1440)
+PASS axe 0 violations · desktop · dag
+PASS desktop · dag every panel and KPI has a tooltip (41 tooltips)
+PASS desktop · layers renders (Layers)
+PASS no horizontal page overflow · desktop · layers (1440 vs 1440)
+PASS axe 0 violations · desktop · layers
+PASS desktop · layers every panel and KPI has a tooltip (4 tooltips)
+PASS desktop · quality renders (Data quality)
+PASS no horizontal page overflow · desktop · quality (1440 vs 1440)
+PASS axe 0 violations · desktop · quality
+PASS desktop · quality every panel and KPI has a tooltip (21 tooltips)
+PASS desktop · schema renders (Schema & CDC)
+PASS no horizontal page overflow · desktop · schema (1440 vs 1440)
+PASS axe 0 violations · desktop · schema
+PASS desktop · schema every panel and KPI has a tooltip (22 tooltips)
+PASS desktop · lineage renders (Lineage)
+PASS no horizontal page overflow · desktop · lineage (1440 vs 1440)
+PASS axe 0 violations · desktop · lineage
+PASS desktop · lineage every panel and KPI has a tooltip (21 tooltips)
+PASS desktop · performance renders (Performance & cost)
+PASS no horizontal page overflow · desktop · performance (1440 vs 1440)
+PASS axe 0 violations · desktop · performance
+PASS desktop · performance every panel and KPI has a tooltip (28 tooltips)
+PASS desktop · sql renders (SQL workbench)
+PASS no horizontal page overflow · desktop · sql (1440 vs 1440)
+PASS axe 0 violations · desktop · sql
+PASS desktop · sql every panel and KPI has a tooltip (6 tooltips)
+PASS desktop · dashboard renders (Identity Access Analytics)
+PASS no horizontal page overflow · desktop · dashboard (1440 vs 1440)
+PASS axe 0 violations · desktop · dashboard
+PASS desktop · dashboard every panel and KPI has a tooltip (33 tooltips)
+PASS desktop · managers renders (For managers)
+PASS no horizontal page overflow · desktop · managers (1440 vs 1440)
+PASS axe 0 violations · desktop · managers
+PASS desktop · managers every panel and KPI has a tooltip (7 tooltips)
+PASS hovering a KPI shows its explanation
+PASS DAG shows 20 tasks
+PASS selecting a DAG node opens its task pane
+PASS task SQL tab shows the SCD2 SQL
+PASS run grid cell opens a retried attempt with its logs
+PASS layers: dim_identity shows SCD2 columns and its SQL
+PASS quality: quarantine filter works
+PASS lineage: tracing a figure shows its column path
+PASS lineage: selecting a table highlights upstream and downstream
+PASS SQL rebuild in DuckDB matches the screens (21 of 21 checks matchthe SQL rebuild equ)
+PASS running the whole pipeline again changes nothing (idempotent)
+PASS star-schema preset query returns rows
+PASS SQL errors are shown inline
+PASS lab · late_file plays to the outcome screen
+PASS lab · late_file outcome headline: Recovered and on time. The late file was caught, bad rows were held back, and trusted data was live at 02:51.
+PASS lab · late_file outcome has 6 KPIs, recap (9), comparison, dataset table and CTAs
+PASS lab · late_file count-up KPIs reach their final values
+PASS axe 0 violations · desktop · lab outcome late_file
+PASS lab · schema_change plays to the outcome screen
+PASS lab · schema_change outcome headline: Recovered and on time. The schema change was caught, bad rows were held back, and trusted data was live at 02:10.
+PASS lab · schema_change outcome has 6 KPIs, recap (9), comparison, dataset table and CTAs
+PASS lab · schema_change count-up KPIs reach their final values
+PASS schema change: contract v3 registered
+PASS axe 0 violations · desktop · lab outcome schema_change
+PASS lab · dup_keys plays to the outcome screen
+PASS lab · dup_keys outcome headline: Recovered and on time. The duplicate keys were caught, bad rows were held back, and trusted data was live at 02:06.
+PASS lab · dup_keys outcome has 6 KPIs, recap (8), comparison, dataset table and CTAs
+PASS lab · dup_keys count-up KPIs reach their final values
+PASS duplicate keys: outcome shows 11 quarantined rows, including the 8 conflicting HR replays
+PASS axe 0 violations · desktop · lab outcome dup_keys
+PASS recap timeline jumps back into the run
+PASS try it yourself: all three faults together reach the outcome
+PASS combined outcome headline
+PASS dashboard now shows tonight’s data (through 11 Dec)
+PASS lab run appears in run history
+PASS after the lab run, the DuckDB rebuild still matches the screens
+PASS schema registry shows directory contract v3 after the lab run
+PASS desktop · no console errors, warnings or failed requests
+PASS phone · overview renders (Overview)
+PASS no horizontal page overflow · phone · overview (390 vs 390)
+PASS axe 0 violations · phone · overview
+PASS phone · lab renders (Fault lab)
+PASS no horizontal page overflow · phone · lab (390 vs 390)
+PASS axe 0 violations · phone · lab
+PASS phone · dag renders (DAG & runs)
+PASS no horizontal page overflow · phone · dag (390 vs 390)
+PASS axe 0 violations · phone · dag
+PASS phone · layers renders (Layers)
+PASS no horizontal page overflow · phone · layers (390 vs 390)
+PASS axe 0 violations · phone · layers
+PASS phone · quality renders (Data quality)
+PASS no horizontal page overflow · phone · quality (390 vs 390)
+PASS axe 0 violations · phone · quality
+PASS phone · schema renders (Schema & CDC)
+PASS no horizontal page overflow · phone · schema (390 vs 390)
+PASS axe 0 violations · phone · schema
+PASS phone · lineage renders (Lineage)
+PASS no horizontal page overflow · phone · lineage (390 vs 390)
+PASS axe 0 violations · phone · lineage
+PASS phone · performance renders (Performance & cost)
+PASS no horizontal page overflow · phone · performance (390 vs 390)
+PASS axe 0 violations · phone · performance
+PASS phone · sql renders (SQL workbench)
+PASS no horizontal page overflow · phone · sql (390 vs 390)
+PASS axe 0 violations · phone · sql
+PASS phone · dashboard renders (Identity Access Analytics)
+PASS no horizontal page overflow · phone · dashboard (390 vs 390)
+PASS axe 0 violations · phone · dashboard
+PASS phone · managers renders (For managers)
+PASS no horizontal page overflow · phone · managers (390 vs 390)
+PASS axe 0 violations · phone · managers
+PASS phone · scenario reaches the outcome
+PASS phone · no horizontal overflow at any point during the scenario (max 390px)
+PASS no horizontal page overflow · phone · lab outcome (390 vs 390)
+PASS axe 0 violations · phone · lab outcome
+PASS phone · menu opens
+PASS phone · no console errors, warnings or failed requests
+122 PASS, 0 FAIL · 2026-12-12T15:54:28.050Z

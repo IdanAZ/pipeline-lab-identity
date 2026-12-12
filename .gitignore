@@ -1,0 +1,4 @@
+_tmp/
+cfdeploy/
+node_modules/
+*.log
